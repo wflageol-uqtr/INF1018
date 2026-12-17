@@ -1,0 +1,13 @@
+(defun double (x)
+	(+ x x))
+
+(defun eight-times (x)
+	(double (double (double x))))
+
+(let d2 (double 20))
+(let d4 (double 5))
+(let q6 (eight-times 2))
+
+(printfn d2)
+(printfn d4)
+(printfn q6)

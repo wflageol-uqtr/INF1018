@@ -1,0 +1,3 @@
+(let liste (list 2 3 4 5))
+
+(reduce * liste)

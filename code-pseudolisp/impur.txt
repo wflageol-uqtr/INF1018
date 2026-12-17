@@ -1,0 +1,9 @@
+(let x 20)
+
+(defun inc ()
+  (set x (+ x 1)))
+
+(let xs (list 1 2 3))
+
+(defun inc-list ()
+  (map inc xs))
